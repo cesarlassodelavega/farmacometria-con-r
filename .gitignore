@@ -1,0 +1,10 @@
+# R y RStudio
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+resultados/
+
+# Nunca datos de pacientes reales en este repositorio
+casos/
+datos_reales/
